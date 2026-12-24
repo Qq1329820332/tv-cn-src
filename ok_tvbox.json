@@ -1,23 +1,22 @@
 {
-  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/Qq1329820332/tv-cn-src/main/cn_spider.jar",
-  "home": "CN4K",
-  "wallpaper": "",
+  "spider": "https://gh-proxy.org/https://github.com/Qq1329820332/tv-cn-src/releases/download/v1.1-htauto/cn_spider_plus.jar",
+  "home": "HT4K",
+  "wallpaper": "https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/pic/wallpaper.jpg",
   "sites": [
     {
-      "key": "CN4K",
-      "name": "⚡ 大陆4K主线 · 官方原画(免电脑)",
+      "key": "HT4K",
+      "name": "🎬 海外院线4K · 自动兜底",
       "type": 3,
-      "api": "csp_CnGate",
+      "api": "csp_HTAuto",
+      "ext": "",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
-      "changeable": 0,
-      "timeout": 20,
-      "ext": "{\"inner\": \"App99\", \"inner_ext\": \"{\\\"host\\\": \\\"http://103.217.190.91:19987/app/bn\\\", \\\"versionName\\\": \\\"3.5.8\\\", \\\"name\\\": \\\"半日闲\\\", \\\"package\\\": \\\"com.yf.lelian\\\", \\\"buildNumber\\\": \\\"2001\\\", \\\"buildSignature\\\": \\\"A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC\\\"}\", \"allow\": [\"4K\", \"专线\", \"自营\"], \"drop\": [\"海外\", \"有广\", \"澳门\", \"勿信\", \"非凡\", \"量子\"], \"types\": [\"电影\", \"电视剧\", \"综艺\", \"动漫\", \"纪录片\"]}"
+      "filterable": 1,
+      "changeable": 1
     },
     {
       "key": "YD4K",
-      "name": "⚡ 移动官方4K · 移动云CDN(纯大陆)",
+      "name": "⚡ 移动官方4K · 移动云精选",
       "type": 3,
       "api": "csp_Yidong4K",
       "searchable": 1,
@@ -44,7 +43,7 @@
     {
       "name": "中国大陆高清直播(40台验真)",
       "type": 0,
-      "url": "file:///sdcard/TV/cn_live.m3u",
+      "url": "https://fastly.jsdelivr.net/gh/Qq1329820332/tv-cn-src@main/cn_live.m3u",
       "epg": "https://fastly.jsdelivr.net/gh/fanmingming/live@main/e.xml",
       "timeout": 10
     }

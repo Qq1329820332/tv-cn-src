@@ -45,7 +45,7 @@
       "name": "中国大陆高清直播(40台验真)",
       "type": 0,
       "url": "file:///sdcard/TV/cn_live.m3u",
-      "epg": "https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/e.xml",
+      "epg": "https://fastly.jsdelivr.net/gh/fanmingming/live@main/e.xml",
       "timeout": 10
     }
   ],

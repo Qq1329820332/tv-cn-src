@@ -1,0 +1,163 @@
+#EXTM3U x-tvg-url="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/e.xml"
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV1.png" tvg-chno="1" group-title="央视",CCTV-1
+http://123.123.204.71:9998/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV1.png" tvg-chno="1" group-title="央视",CCTV-1
+http://123.123.194.32:9998/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV1.png" tvg-chno="1" group-title="央视",CCTV-1
+http://117.8.143.247:8834/rtp/225.1.1.120:5002
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV2.png" tvg-chno="2" group-title="央视",CCTV-2
+http://123.123.194.32:9998/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV2.png" tvg-chno="2" group-title="央视",CCTV-2
+http://123.123.204.71:9998/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV2.png" tvg-chno="2" group-title="央视",CCTV-2
+http://117.8.142.119:8834/rtp/225.1.1.133:5002
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV3.png" tvg-chno="3" group-title="央视",CCTV-3
+http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV3.png" tvg-chno="3" group-title="央视",CCTV-3
+http://122.246.148.67:8188/udp/233.50.201.196:5140
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV3.png" tvg-chno="3" group-title="央视",CCTV-3
+http://117.9.45.217:4022/rtp/225.1.1.158:5002
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV3.png" tvg-chno="3" group-title="央视",CCTV-3
+http://117.8.143.247:8834/rtp/225.1.1.158:5002
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV4.png" tvg-chno="4" group-title="央视",CCTV-4
+http://123.123.204.71:9998/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV4.png" tvg-chno="4" group-title="央视",CCTV-4
+http://123.123.194.32:9998/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV4.png" tvg-chno="4" group-title="央视",CCTV-4
+http://117.8.142.119:8834/rtp/225.1.1.150:5002
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV5.png" tvg-chno="5" group-title="央视",CCTV-5
+http://123.123.204.71:9998/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV5.png" tvg-chno="5" group-title="央视",CCTV-5
+http://220.169.100.41:10087/udp/239.76.254.214:9000
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV5.png" tvg-chno="5" group-title="央视",CCTV-5
+http://122.246.147.202:8188/udp/233.50.201.197:5140
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV6.png" tvg-chno="6" group-title="央视",CCTV-6
+http://123.123.204.71:9998/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV6.png" tvg-chno="6" group-title="央视",CCTV-6
+http://122.246.147.202:8188/udp/233.50.201.198:5140
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV6.png" tvg-chno="6" group-title="央视",CCTV-6
+http://124.112.188.31:4022/rtp/238.1.78.172:7248
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV7.png" tvg-chno="7" group-title="央视",CCTV-7
+http://123.123.204.71:9998/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV7.png" tvg-chno="7" group-title="央视",CCTV-7
+http://117.8.143.247:8834/rtp/225.1.1.138:5002
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV7.png" tvg-chno="7" group-title="央视",CCTV-7
+http://117.9.45.217:4022/rtp/225.1.1.138:5002
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV8.png" tvg-chno="8" group-title="央视",CCTV-8
+http://123.123.194.32:9998/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV8.png" tvg-chno="8" group-title="央视",CCTV-8
+http://123.123.204.71:9998/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV8.png" tvg-chno="8" group-title="央视",CCTV-8
+http://117.8.143.247:8834/rtp/225.1.1.196:5002
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV9.png" tvg-chno="9" group-title="央视",CCTV-9
+http://123.123.204.71:9998/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV9.png" tvg-chno="9" group-title="央视",CCTV-9
+http://42.237.223.183:8899/rtp/225.1.4.77:1106
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV9.png" tvg-chno="9" group-title="央视",CCTV-9
+http://117.8.143.247:8834/rtp/225.1.1.119:5002
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV10.png" tvg-chno="10" group-title="央视",CCTV-10
+http://123.123.204.71:9998/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV10.png" tvg-chno="10" group-title="央视",CCTV-10
+http://220.169.109.72:802/udp/239.76.246.160:1234
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV10.png" tvg-chno="10" group-title="央视",CCTV-10
+http://144.255.36.236:8288/udp/239.21.1.155:5002
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV11.png" tvg-chno="11" group-title="央视",CCTV-11
+http://123.123.204.71:9998/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV11.png" tvg-chno="11" group-title="央视",CCTV-11
+http://117.9.45.217:4022/rtp/225.1.2.192:5002
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV11.png" tvg-chno="11" group-title="央视",CCTV-11
+http://117.8.143.247:8834/rtp/225.1.2.192:5002
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV12.png" tvg-chno="12" group-title="央视",CCTV-12
+http://123.123.194.32:9998/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV12.png" tvg-chno="12" group-title="央视",CCTV-12
+http://123.123.204.71:9998/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV12.png" tvg-chno="12" group-title="央视",CCTV-12
+http://124.112.188.31:4022/rtp/238.1.78.242:7808
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV13.png" tvg-chno="13" group-title="央视",CCTV-13
+http://123.123.204.71:9998/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV13.png" tvg-chno="13" group-title="央视",CCTV-13
+http://124.112.188.31:4022/rtp/238.1.79.35:4392
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV13.png" tvg-chno="13" group-title="央视",CCTV-13
+http://122.246.147.202:8188/udp/233.50.201.246:5140
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV14.png" tvg-chno="14" group-title="央视",CCTV-14
+http://123.123.204.71:9998/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV14.png" tvg-chno="14" group-title="央视",CCTV-14
+http://123.123.194.32:9998/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV14.png" tvg-chno="14" group-title="央视",CCTV-14
+http://117.8.142.119:8834/rtp/225.1.1.144:5002
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV15.png" tvg-chno="15" group-title="央视",CCTV-15
+http://117.8.143.247:8834/rtp/225.1.2.194:5002
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV15.png" tvg-chno="15" group-title="央视",CCTV-15
+http://39.77.160.41:4002/rtp/239.253.254.170:8000
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV15.png" tvg-chno="15" group-title="央视",CCTV-15
+http://144.255.36.236:8288/udp/239.21.2.4:5002
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV16.png" tvg-chno="16" group-title="央视",CCTV-16
+http://122.246.147.202:8188/udp/233.50.201.63:5140
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV16.png" tvg-chno="16" group-title="央视",CCTV-16
+http://220.169.100.41:10087/udp/239.76.253.230:9000
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV16.png" tvg-chno="16" group-title="央视",CCTV-16
+http://27.129.145.110:4433/hls/16/index.m3u8
+#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV17.png" tvg-chno="17" group-title="央视",CCTV-17
+http://117.8.142.119:8834/rtp/225.1.2.52:5002
+#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV17.png" tvg-chno="17" group-title="央视",CCTV-17
+http://39.77.160.41:4002/rtp/239.253.254.168:8000
+#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV17.png" tvg-chno="17" group-title="央视",CCTV-17
+http://220.169.100.41:10087/udp/239.76.252.238:9000
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV5%2B.png" tvg-chno="18" group-title="央视",CCTV-5+
+http://220.169.100.41:10087/udp/239.76.254.215:9000
+#EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV4K.png" tvg-chno="19" group-title="央视",CCTV-4K
+http://220.169.100.41:10087/udp/239.76.254.101:9000
+#EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV4K.png" tvg-chno="19" group-title="央视",CCTV-4K
+http://124.235.218.154:8800/rtp/239.37.0.31:5540
+#EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV4K.png" tvg-chno="19" group-title="央视",CCTV-4K
+http://111.227.202.189:4022/rtp/239.254.201.67:6000
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" tvg-chno="20" group-title="卫视",北京卫视
+http://117.9.45.217:4022/rtp/225.1.1.113:5002
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" tvg-chno="20" group-title="卫视",北京卫视
+http://144.255.36.236:8288/udp/239.21.1.88:5002
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" tvg-chno="20" group-title="卫视",北京卫视
+http://171.105.179.47:4022/udp/239.81.0.109:4056
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" tvg-chno="21" group-title="卫视",东方卫视
+http://123.123.194.32:9998/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" tvg-chno="21" group-title="卫视",东方卫视
+http://123.123.204.71:9998/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" tvg-chno="21" group-title="卫视",东方卫视
+http://117.8.142.119:8834/rtp/225.1.2.31:5002
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png" tvg-chno="22" group-title="卫视",江苏卫视
+http://123.123.194.32:9998/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" tvg-chno="23" group-title="卫视",浙江卫视
+http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" tvg-chno="25" group-title="卫视",广东卫视
+http://123.123.204.71:9998/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" tvg-chno="27" group-title="卫视",山东卫视
+http://124.112.188.31:4022/rtp/238.1.78.169:7224
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" tvg-chno="28" group-title="卫视",四川卫视
+http://117.8.142.119:8834/rtp/225.1.1.123:5002
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" tvg-chno="29" group-title="卫视",湖北卫视
+http://123.123.194.32:9998/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" tvg-chno="30" group-title="卫视",安徽卫视
+http://123.123.194.32:9998/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" tvg-chno="32" group-title="卫视",天津卫视
+http://222.169.85.8:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" tvg-chno="33" group-title="卫视",重庆卫视
+http://117.8.142.119:8834/rtp/225.1.1.155:5002
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png" tvg-chno="34" group-title="卫视",河南卫视
+http://117.8.143.247:8834/rtp/225.1.2.61:5002
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" tvg-chno="35" group-title="卫视",河北卫视
+http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" tvg-chno="36" group-title="卫视",辽宁卫视
+http://117.8.142.119:8834/rtp/225.1.1.154:5002
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" tvg-chno="37" group-title="卫视",黑龙江卫视
+http://120.40.39.246:352/newlive/live/hls/38/live.m3u8
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" tvg-chno="38" group-title="卫视",吉林卫视
+http://117.8.142.119:8834/rtp/225.1.2.26:5002
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" tvg-chno="40" group-title="卫视",陕西卫视
+http://42.237.223.183:8899/rtp/225.1.4.39:1068
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" tvg-chno="43" group-title="卫视",云南卫视
+http://39.77.160.41:4002/rtp/239.253.254.196:8000
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" tvg-chno="44" group-title="卫视",贵州卫视
+http://123.123.194.32:9998/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" tvg-chno="45" group-title="卫视",广西卫视
+http://39.77.160.41:4002/rtp/239.253.254.197:8000
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" tvg-chno="47" group-title="卫视",江西卫视
+http://117.8.143.247:8834/rtp/225.1.2.29:5002
